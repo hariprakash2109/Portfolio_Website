@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Page Not Found</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #f4f4f4;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh; 
+    }
+
+    .container {
+      text-align: center;
+      padding: 20px;
+      flex: 1;
+    }
+
+    h1 {
+      font-size: 80px;
+      margin: 0;
+      color: #ff6b6b;
+    }
+
+    p {
+      font-size: 18px;
+      margin: 10px 0 30px;
+      color: #333;
+    }
+    button {
+      font-weight: 500;
+      padding: 12px 20px;
+      background: #efefef;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.4s;
+      font-size: 18px;
+    }
+
+    button:hover {
+      background-color: rgb(240, 135, 7);
+      color: #fff;
+    }
+    .illustration {
+      font-size: 80px;
+      color: #007bff;
+      margin-bottom: 20px;
+    }
+    footer {
+      background-color: #f8f8f8;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    .bottom-footer {
+      font-size: 14px;
+      color: #666;
+    }
+
+    .bottom-footer a {
+      text-decoration: none;
+      color: #007bff;
+      font-weight: bold;
+    }
+
+    .bottom-footer a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 60px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      button {
+        font-size: 16px;
+        padding: 10px 16px;
+      }
+
+      .illustration {
+        font-size: 60px;
+      }
+
+      .bottom-footer {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="illustration">🚧</div>
+    <h1>404</h1>
+    <p>Oops! The page you're looking for doesn't exist. It will be available soon.</p>
+    <button onclick="window.location.href='index.html'">Go Back Home</button>
+  </div>
+
+  <footer>
+    <div class="bottom-footer">
+      <p>Copyright &copy; <a href="#home">Hari Prakash S</a> - All rights reserved - 2024</p>
+    </div>
+  </footer>
+</body>
+</html>

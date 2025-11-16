@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+  <title>Online Certification</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+  }
+  .container {
+    margin: 20px auto;
+    max-width: 90%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(30, 159, 171);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+  }
+
+  table, th, td {
+    border: 1px solid #ddd;
+  }
+
+  th, td {
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+  }
+
+  th {
+    background-color: #f8f8f8;
+    font-weight: bold;
+  }
+  .table-responsive {
+    overflow-x: auto;
+  }
+  .button {
+    background-color: rgb(228, 32, 32);
+    color: #fff;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    border: none;
+    height: 40px;
+    font-size: 14px;
+  }
+
+  .button:hover {
+    background-color: red;
+  }
+
+  .btn {
+    font-weight: 500;
+    padding: 12px 20px;
+    background: #efefef;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.4s;
+    margin: 20px 0;
+    display: inline-block;
+  }
+
+  .btn:hover {
+    background-color: rgb(224, 136, 14);
+    color: #fff;
+  }
+  footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #F8F8F8;
+    padding: 40px 20px;
+  }
+
+  .footer-social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    box-shadow: 0px 2px 5px 0px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .icon:hover {
+    color: rgb(30, 159, 171);
+  }
+
+  .bottom-footer {
+    font-size: 12px;
+    margin-top: 20px;
+    text-align: center;
+  }
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 20px;
+    }
+
+    th, td {
+      font-size: 12px;
+      padding: 8px;
+    }
+
+    .button {
+      font-size: 12px;
+      height: 35px;
+    }
+
+    .btn {
+      font-size: 14px;
+      padding: 10px 15px;
+    }
+
+    .icon {
+      width: 30px;
+      height: 30px;
+    }
+
+    .footer-social-icons {
+      gap: 15px;
+    }
+  }
+</style>
+<body>
+  <div class="container">
+    <h1>Online Certification List</h1>
+    <table id="certificateTable">
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>Conducted By</th>
+          <th>Certificate Name</th>
+          <th>Certificate</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+            <td>1</td>
+            <td>MARCELLO TECH</td>
+            <td>Python EXPRESS 2024</td>
+            <td><a href="Images/PYTHON.jpg"><button class="button">View</button></a></td>
+          </tr>
+      </tbody>
+        <tr>
+          <td>2</td>
+          <td>Reccsar Private Limited</td>
+          <td>Python</td>
+          <td><a href="Images/Python_HARI_PRAKASH_S_151023.pdf"><button class="button">View</button></a></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Reccsar Private Limited</td>
+          <td>FULLSTACK WEB DEVELOPMENT</td>
+          <td><a href="Images/Fullstack_HARI_PRAKASH_S_221023.pdf"><button class="button">View</button></a></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Reccsar Private Limited</td>
+          <td>GIT & GITHUB</td>
+          <td><a href="Images/Git_HARI_PRAKASH_S_51123.pdf"><button class="button">View</button></a></td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>Reccsar Private Limited</td>
+          <td>NODE JS</td>
+          <td><a href="Images/Nodejs_HARI_PRAKASH_S_261123.pdf"><button class="button">View</button></a></td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>Reccsar Private Limited</td>
+          <td>IOT</td>
+          <td><a href="Images/IOT_HARI_PRAKASH_S_171223.pdf"><button class="button">View</button></a></td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Reccsar Private Limited</td>
+            <td>JavaScript</td>
+            <td><a href="Images/Javascript_HARI_PRAKASH_S_31223.pdf"><button class="button">View</button></a></td>
+          </tr>
+        <tr>
+            <td>8</td>
+            <td>Reccsar Private Limited</td>
+            <td>AWS</td>
+            <td><a href="Images/Aws_HARI_PRAKASH_S_18224.pdf"><button class="button">View</button></a></td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Reccsar Private Limited</td>
+            <td>DEVOPS</td>
+            <td><a href="Images/Devops_HARI_PRAKASH_S_3324 (1).pdf"><button class="button">View</button></a></td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>Reccsar Private Limited</td>
+            <td>DEEP LEARNING</td>
+            <td><a href="Images/DL_HARI_PRAKASH_S_171124.pdf"><button class="button">View</button></a></td>
+            <tr>
+                <td>11</td>
+                <td>Reccsar Private Limited</td>
+                <td>NLP</td>
+                <td><a href="Images/NLP_HARI_PRAKASH_S_241124.pdf"><button class="button">View</button></a></td>
+              </tr>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td>Reccsar Private Limited</td>
+            <td>JAVA</td>
+            <td><a href="Images/JAVA_HARI_PRAKASH_S_221224.pdf"><button class="button">View</button></a></td>
+          </tr>
+          <tr>
+            <td>13</td>
+            <td>Hackerrank</td>
+            <td>JAVA(Basic)</td>
+            <td><a href="Images/java_basic certificate.jpg"><button class="button">View</button></a></td>
+          </tr>
+          <tr>
+            <td>14</td>
+            <td>Hackerrank</td>
+            <td>CSS(Basic)</td>
+            <td><a href="Images/css certificate.jpg"><button class="button">View</button></a></td>
+          </tr>
+          <tr>
+            <td>15</td>
+            <td>Hackerrank</td>
+            <td>SQL(Intermediate)</td>
+            <td><a href="Images/sql_intermediate certificate.jpg"><button class="button">View</button></a></td>
+          </tr>
+          <tr>
+            <td>16</td>
+            <td>Hackerrank</td>
+            <td>SQL(Advanced)</td>
+            <td><a href="Images/sql_advanced certificate.jpg"><button class="button">View</button></a></td>
+          </tr>
+    </table>
+  </div>
+  <div id="imageModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImage" alt="Certificate">
+  </div>
+  <center><button class="btn" onclick="window.location.href='../index.html'">BACK TO HOME PAGE</button>
+  </center>
+  <footer>
+    <div class="top-footer">
+      <p>Hari Prakash.S</p>
+    </div>
+    <div class="footer-social-icons">
+        <div class="icon"><a href="mailto:hariprakash2109@gmail.com"><i class="uil uil-google"></i></div></a>
+        <div class="icon"><a href="https://www.linkedin.com/in/s-hari-prakash-572b59286" target="_blank"><i class="uil uil-linkedin-alt"></i></div></a>
+        <div class="icon"><a href="https://wa.me/+918778156781" target="_blank"><i class="uil uil-whatsapp"></i></div></a>
+        <div class="icon"><a href="https://github.com/hari21prakash/hariprakash-website" target="_blank"><i class="uil uil-github-alt"></i></div></a>
+    </div>
+    <div class="bottom-footer">
+        <p>Copyright &copy; <a href="#home" style="text-decoration: none;">Hari Prakash S</a> - All rights reserved - 2024</p>
+    </div>
+</footer>
+  <script src="items.js"></script>
+  
+</body>
+</html>
